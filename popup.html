@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Color-Coded Tabs</title>
+  <link rel="stylesheet" href="popup.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="title">Color-Coded Tabs</div>
+    </header>
+
+    <section class="section">
+      <div class="section-title">Quick assign (this tab)</div>
+      <div id="categoryGrid" class="grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">Tidy this window</div>
+      <button id="tidyBtn" class="ghost">Group all open tabs by domain</button>
+      <div class="hint">Creates one group per domain with neutral colors.</div>
+    </section>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
